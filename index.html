@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Best Redwood | Premium Pergolas & Furniture</title>
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+
+  <style>
+    /* === RESET & BASE === */
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",Arial,sans-serif}
+    body{background:#fff;color:#222;line-height:1.6;overflow-x:hidden;scroll-behavior:smooth}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+    /* === HEADER === */
+    header{
+      position:fixed;top:0;left:0;width:100%;z-index:999;
+      background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.08);
+      padding:14px 28px;display:flex;justify-content:space-between;align-items:center
+    }
+    header .logo{font-size:1.4rem;font-weight:700;color:#b24f1a}
+    nav ul{list-style:none;display:flex;gap:24px}
+    nav li a{font-weight:500;transition:.3s}
+    nav li a:hover{color:#b24f1a}
+
+    /* === HERO === */
+    .hero {
+      height: 100vh;
+      position: relative;
+      display: flex;align-items: center;justify-content: center;
+      color: #fff;text-align: center;overflow: hidden;
+    }
+    .hero img.hero-bg {
+      position:absolute;top:0;left:0;width:100%;height:100%;
+      object-fit:cover;z-index:-2;
+      transform: scale(1); /* start */
+      animation: zoomHero 15s ease-in-out forwards;
+    }
+    .hero::after {
+      content:"";position:absolute;top:0;left:0;width:100%;height:100%;
+      background:rgba(0,0,0,0.3);z-index:-1;
+    }
+    .hero-inner {
+      position: relative;z-index: 2;max-width: 780px;padding: 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;margin-bottom: 16px;font-weight: 700;
+      opacity:0;transform:translateY(-30px);animation: fadeDown 1.2s forwards;
+    }
+    .hero p {
+      font-size: 1.3rem;margin-bottom: 26px;font-weight:300;color:#f0f0f0;
+      opacity:0;transform:translateY(30px);animation: fadeUp 1.4s forwards;
+    }
+    .hero-buttons {
+      display:flex;gap:15px;justify-content:center;
+    }
+
+    /* === BUTTONS === */
+    .btn{display:inline-block;padding:14px 28px;border-radius:50px;font-weight:600;transition:.3s}
+    .btn.primary{background:#b24f1a;color:#fff}
+    .btn.primary:hover{background:#8c3c13;transform:translateY(-3px)}
+    .btn.outline{border:2px solid #fff;color:#fff}
+    .btn.outline:hover{background:#fff;color:#b24f1a;transform:translateY(-3px)}
+    .btn.glow{box-shadow:0 0 10px rgba(178,79,26,0.6);transition:all 0.3s ease;}
+    .btn.glow:hover{box-shadow:0 0 20px rgba(178,79,26,0.9);transform:translateY(-3px)}
+
+    /* === ABOUT === */
+    section{padding:80px 20px;max-width:1200px;margin:auto}
+    .about{text-align:center}
+    .about h2{font-size:2rem;margin-bottom:18px}
+    .about p{max-width:800px;margin:auto;color:#555}
+
+    /* === PRODUCTS === */
+    .products h2{text-align:center;font-size:2rem;margin-bottom:40px}
+    .product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+    .product-card{
+      background:#fff;border-radius:14px;overflow:hidden;
+      box-shadow:0 8px 24px rgba(0,0,0,.08);transition:.3s;transform:translateY(0)
+    }
+    .product-card:hover{transform:translateY(-8px);box-shadow:0 14px 32px rgba(0,0,0,.15)}
+    .product-card img{height:220px;object-fit:cover;transition:transform .4s}
+    .product-card:hover img{transform:scale(1.05)}
+    .card-body{padding:18px}
+    .card-body h3{margin-bottom:8px;font-size:1.2rem}
+    .price{color:#b24f1a;font-weight:700;margin-bottom:10px;display:block}
+    .card-body .btn{padding:10px 20px;border-radius:8px;font-size:.9rem}
+    .card-body .btn:hover{transform:scale(1.05)}
+
+    /* === CTA FOOTER === */
+    .cta-footer{background:#b24f1a;color:#fff;text-align:center;padding:50px 20px;margin-top:80px}
+    .cta-footer h2{font-size:2rem;margin-bottom:20px}
+    .cta-footer .btn{background:#fff;color:#b24f1a;margin:0 8px}
+    .cta-footer .btn:hover{background:#222;color:#fff}
+
+    /* === ANIMATIONS === */
+    @keyframes fadeDown {to {opacity:1;transform:translateY(0)}}
+    @keyframes fadeUp {to {opacity:1;transform:translateY(0)}}
+    @keyframes zoomHero {to {transform: scale(1.15)}}
+
+    /* === RESPONSIVE === */
+    @media(max-width:768px){
+      nav ul{display:none}
+      .hero h1{font-size:2.2rem}
+      .hero p{font-size:1rem}
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Best Redwood</div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img src="hero.jpg" alt="Best Redwood Furniture" class="hero-bg">
+    <div class="hero-inner">
+      <h1>Premium Redwood Pergolas & Outdoor Furniture</h1>
+      <p>Handcrafted quality, timeless design, and nationwide shipping.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn primary glow">Shop Now</a>
+        <a href="#contact" class="btn outline">Request a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" data-aos="fade-up">
+    <h2>About Best Redwood</h2>
+    <p>We craft pergolas, gazebos, and premium outdoor furniture using the highest quality redwood.
+       Our products are designed to last, combining timeless style with unmatched durability.</p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <h2 data-aos="fade-up">Featured Products</h2>
+    <div class="product-grid">
+      <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="img 1.webp" alt="Redwood Pergola">
+        <div class="card-body">
+          <h3>Classic Redwood Pergola</h3>
+          <span class="price">$2,499</span>
+          <a href="#" class="btn primary">Request Quote</a>
+        </div>
+      </div>
+      <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="img (3).webp" alt="Outdoor Dining Set">
+        <div class="card-body">
+          <h3>Redwood Outdoor Dining Set</h3>
+          <span class="price">$1,075</span>
+          <a href="#" class="btn primary">Request Quote</a>
+        </div>
+      </div>
+      <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+        <img src="img (2).webp" alt="Garden Bench">
+        <div class="card-body">
+          <h3>Handcrafted Garden Bench</h3>
+          <span class="price">$649</span>
+          <a href="#" class="btn primary">Request Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FOOTER -->
+  <section class="cta-footer" id="contact" data-aos="zoom-in">
+    <h2>Bring Timeless Redwood Into Your Outdoor Space</h2>
+    <a href="#products" class="btn">Shop Collection</a>
+    <a href="#" class="btn">Get a Free Quote</a>
+  </section>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration:1000, once:true });
+  </script>
+</body>
+</html>
